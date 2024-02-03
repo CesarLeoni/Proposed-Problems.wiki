@@ -1,6 +1,7 @@
 Ați fost recent angajați la o firmă de top din București pe partea de IT, iar șeful vostru pare să nu vă placă, așa că vrea să vă testeze cu niște probleme ca să vă pună bețe în roate. Norocul vostru că ați învățat la SDA și sigur îi veți demonstra de ce sunteți capabili.
 
 Cerințe
+     
      a: Se citește de la tastatură un număr n și apoi n numere întregi. Trebuie să verificați care număr e mai mare dintre pătratul celui mai mic număr și radicalul celui mai mare număr. Afișati cu două zecimale numărul mai mare dintre cele două.
 
      b: Se citesc de la tastatură numele de familie ale colegilor voștri de muncă până la EOF, vi se cere să le ordonați numele descrescător și să numărați câți angajați unici are firma. !!! Dacă numele angajaților apar de mai multe ori se vor afișa doar o dată !!!
